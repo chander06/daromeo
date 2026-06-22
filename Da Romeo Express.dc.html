@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:#f6f1e7;color:#1b1a17;font-family:'Hanken Grotesk',sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+a{color:inherit;text-decoration:none;}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</helmet>
+
+<div id="top">
+
+<!-- ===== NAV ===== -->
+<header style="position:sticky;top:0;z-index:60;background:rgba(246,241,231,0.85);backdrop-filter:blur(12px);border-bottom:1px solid #e6ddca;">
+  <div style="max-width:1160px;margin:0 auto;padding:18px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="#top" style="font-family:'Bodoni Moda',serif;font-weight:700;font-size:21px;letter-spacing:0.2px;">Da Romeo<span style="color:#d8462a;">.</span></a>
+    <nav style="display:flex;gap:34px;align-items:center;">
+      <a href="#storia" style="font-size:13px;font-weight:500;letter-spacing:0.2px;color:#565045;" style-hover="{color:'#d8462a'}">Storia</a>
+      <a href="#ingredienti" style="font-size:13px;font-weight:500;letter-spacing:0.2px;color:#565045;" style-hover="{color:'#d8462a'}">Ingredienti</a>
+      <a href="#menu" style="font-size:13px;font-weight:500;letter-spacing:0.2px;color:#565045;" style-hover="{color:'#d8462a'}">Menù</a>
+      <a href="#galleria" style="font-size:13px;font-weight:500;letter-spacing:0.2px;color:#565045;" style-hover="{color:'#d8462a'}">Galleria</a>
+      <a href="#contatti" style="font-size:13px;font-weight:500;letter-spacing:0.2px;color:#565045;" style-hover="{color:'#d8462a'}">Contatti</a>
+    </nav>
+    <a href="tel:0656306328" style="font-family:'Space Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.5px;border:1px solid #cdbf9f;padding:9px 16px;border-radius:999px;" style-hover="{borderColor:'#d8462a',color:'#d8462a'}">06 5630 6328</a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section style="max-width:1160px;margin:0 auto;padding:88px 34px 64px;">
+  <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d8462a;margin-bottom:30px;">Frascati · Via Lunati · dal 2024</div>
+  <h1 style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:78px;line-height:0.98;letter-spacing:-2.5px;margin:0 0 30px;max-width:920px;text-wrap:balance;">
+    La pizza romana, <span style="font-family:'Bodoni Moda',serif;font-weight:500;font-style:italic;letter-spacing:-1px;">fatta come una volta</span>.
+  </h1>
+  <p style="font-size:19px;line-height:1.6;color:#5c5648;max-width:540px;margin:0 0 38px;">
+    Farina umbra macinata a pietra, forno a legna, ingredienti genuini di piccoli produttori locali. Una ricetta che parte dal 1978.
+  </p>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+    <a href="#menu" style="background:#1b1a17;color:#f6f1e7;font-weight:600;font-size:15px;padding:15px 28px;border-radius:999px;" style-hover="{background:'#d8462a'}">Guarda il menù</a>
+    <a href="tel:0656306328" style="font-weight:600;font-size:15px;padding:14px 22px;color:#1b1a17;" style-hover="{color:'#d8462a'}">Chiama per ordinare →</a>
+  </div>
+</section>
+
+<!-- ===== HERO IMAGE ===== -->
+<section style="max-width:1160px;margin:0 auto;padding:0 34px 24px;">
+  <div style="aspect-ratio:16/7;width:100%;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;">
+    <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ foto · pizza al forno a legna ]</span>
+  </div>
+</section>
+
+<!-- ===== CLAIMS ===== -->
+<sc-if value="{{ showClaims }}" hint-placeholder-val="{{ true }}">
+<section style="max-width:1160px;margin:0 auto;padding:40px 34px 64px;">
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e6ddca;border:1px solid #e6ddca;border-radius:6px;overflow:hidden;">
+    <div style="background:#f6f1e7;padding:26px 24px;">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;color:#d8462a;margin-bottom:10px;">01</div>
+      <div style="font-weight:700;font-size:16px;margin-bottom:4px;">Forno a legna</div>
+      <div style="font-size:13.5px;color:#7a735f;line-height:1.5;">Cottura veloce, crosta fragrante.</div>
+    </div>
+    <div style="background:#f6f1e7;padding:26px 24px;">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;color:#d8462a;margin-bottom:10px;">02</div>
+      <div style="font-weight:700;font-size:16px;margin-bottom:4px;">Farina umbra</div>
+      <div style="font-size:13.5px;color:#7a735f;line-height:1.5;">Macinata a pietra, Molino Silvestri.</div>
+    </div>
+    <div style="background:#f6f1e7;padding:26px 24px;">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;color:#d8462a;margin-bottom:10px;">03</div>
+      <div style="font-weight:700;font-size:16px;margin-bottom:4px;">Supplì della nonna</div>
+      <div style="font-size:13.5px;color:#7a735f;line-height:1.5;">Storica ricetta, produzione propria.</div>
+    </div>
+    <div style="background:#f6f1e7;padding:26px 24px;">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;color:#d8462a;margin-bottom:10px;">04</div>
+      <div style="font-weight:700;font-size:16px;margin-bottom:4px;">Made in Italy</div>
+      <div style="font-size:13.5px;color:#7a735f;line-height:1.5;">Piccoli produttori dei Castelli.</div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<!-- ===== STORIA ===== -->
+<section id="storia" style="scroll-margin-top:80px;border-top:1px solid #e6ddca;padding:100px 34px;">
+  <div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:0.85fr 1.15fr;gap:72px;align-items:center;">
+    <div style="aspect-ratio:4/5;width:100%;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;align-items:center;justify-content:center;">
+      <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ foto · Daniele ]</span>
+    </div>
+    <div>
+      <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d8462a;margin-bottom:20px;">La storia</div>
+      <h2 style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:42px;line-height:1.05;letter-spacing:-1.4px;margin:0 0 26px;text-wrap:balance;">Un ponte tra passato e futuro.</h2>
+      <p style="font-size:16.5px;line-height:1.7;color:#5c5648;margin:0 0 18px;">Tutto comincia nel 1978, quando Romeo Ferri apre la sua pizzeria a Grottaferrata. È lì che Daniele Olivieri inizia a lavorare a soli 15 anni, crescendo tra farina e forno.</p>
+      <p style="font-size:16.5px;line-height:1.7;color:#5c5648;margin:0 0 30px;">Nel 2024 nasce <strong>Da Romeo Express</strong>, in Via Lunati a Frascati: uno spin-off moderno e fedele alla tradizione, dove oltre vent'anni di mestiere incontrano ingredienti di altissima qualità.</p>
+      <blockquote style="font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;font-size:26px;line-height:1.3;letter-spacing:-0.3px;margin:0;padding-left:22px;border-left:3px solid #d8462a;">Perché una buona pizza deve essere per tutti.</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INGREDIENTI ===== -->
+<section id="ingredienti" style="scroll-margin-top:80px;background:#1b1a17;color:#f1ebdc;padding:100px 34px;">
+  <div style="max-width:1160px;margin:0 auto;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:56px;">
+      <div>
+        <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#e8a23a;margin-bottom:18px;">Materie prime</div>
+        <h2 style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:42px;line-height:1.05;letter-spacing:-1.4px;margin:0;max-width:560px;text-wrap:balance;">Ingredienti scelti uno per uno.</h2>
+      </div>
+      <p style="font-size:15px;line-height:1.6;color:#a59c87;max-width:300px;margin:0;">Ove possibile acquistiamo i nostri ingredienti supportando i piccoli produttori locali.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1px;background:#322f29;border:1px solid #322f29;">
+      <div style="background:#1b1a17;padding:30px 26px;">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;color:#e8a23a;margin-bottom:14px;">01</div>
+        <div style="font-family:'Bodoni Moda',serif;font-weight:600;font-size:21px;margin-bottom:10px;">Farina umbra</div>
+        <div style="font-size:14px;line-height:1.6;color:#a59c87;">Grano umbro macinato a pietra in un mulino ad acqua.</div>
+      </div>
+      <div style="background:#1b1a17;padding:30px 26px;">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;color:#e8a23a;margin-bottom:14px;">02</div>
+        <div style="font-family:'Bodoni Moda',serif;font-weight:600;font-size:21px;margin-bottom:10px;">Fior di latte</div>
+        <div style="font-size:14px;line-height:1.6;color:#a59c87;">Mozzarella fresca, dolce e filante.</div>
+      </div>
+      <div style="background:#1b1a17;padding:30px 26px;">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;color:#e8a23a;margin-bottom:14px;">03</div>
+        <div style="font-family:'Bodoni Moda',serif;font-weight:600;font-size:21px;margin-bottom:10px;">Pomodoro</div>
+        <div style="font-size:14px;line-height:1.6;color:#a59c87;">Selezionato per la sua bassissima acidità.</div>
+      </div>
+      <div style="background:#1b1a17;padding:30px 26px;">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;color:#e8a23a;margin-bottom:14px;">04</div>
+        <div style="font-family:'Bodoni Moda',serif;font-weight:600;font-size:21px;margin-bottom:10px;">Salsiccia di prosciutto</div>
+        <div style="font-size:14px;line-height:1.6;color:#a59c87;">Rigorosamente fresca, da macelleria locale.</div>
+      </div>
+      <div style="background:#1b1a17;padding:30px 26px;">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;color:#e8a23a;margin-bottom:14px;">05</div>
+        <div style="font-family:'Bodoni Moda',serif;font-weight:600;font-size:21px;margin-bottom:10px;">Supplì</div>
+        <div style="font-size:14px;line-height:1.6;color:#a59c87;">Produzione propria, ricetta storica della nonna.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu" style="scroll-margin-top:80px;padding:100px 34px;">
+  <div style="max-width:1160px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:44px;">
+      <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d8462a;margin-bottom:18px;">Il menù</div>
+      <h2 style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:46px;line-height:1.02;letter-spacing:-1.6px;margin:0;">Cosa si mangia</h2>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;border-bottom:1px solid #e6ddca;padding-bottom:18px;margin-bottom:14px;">
+      <sc-for list="{{ cats }}" as="cat" hint-placeholder-count="7">
+        <button onClick="{{ cat.onClick }}" style="{{ cat.style }}">{{ cat.label }}</button>
+      </sc-for>
+    </div>
+    <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1px;color:#a99c81;text-align:center;margin-bottom:36px;min-height:18px;">{{ catNote }}</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 56px;">
+      <sc-for list="{{ items }}" as="item" hint-placeholder-count="10">
+        <div style="display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid #ece3d0;">
+          <div style="flex:1;min-width:0;">
+            <div style="font-weight:600;font-size:16.5px;letter-spacing:-0.2px;">{{ item.name }}</div>
+            <sc-if value="{{ item.desc }}" hint-placeholder-val="x">
+              <div style="font-size:13.5px;color:#8a8270;line-height:1.45;margin-top:3px;">{{ item.desc }}</div>
+            </sc-if>
+          </div>
+          <div style="font-family:'Space Mono',monospace;font-size:14px;font-weight:700;color:#d8462a;white-space:nowrap;">{{ item.price }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERIA ===== -->
+<sc-if value="{{ showGallery }}" hint-placeholder-val="{{ true }}">
+<section id="galleria" style="scroll-margin-top:80px;border-top:1px solid #e6ddca;padding:100px 34px;">
+  <div style="max-width:1160px;margin:0 auto;">
+    <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d8462a;margin-bottom:18px;">Galleria</div>
+    <h2 style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:42px;line-height:1.05;letter-spacing:-1.4px;margin:0 0 44px;">Dal banco al forno</h2>
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:200px;gap:14px;">
+      <div style="grid-column:span 4;grid-row:span 2;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ il locale ]</span></div>
+      <div style="grid-column:span 2;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ supplì ]</span></div>
+      <div style="grid-column:span 2;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ impasto ]</span></div>
+      <div style="grid-column:span 2;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ margherita ]</span></div>
+      <div style="grid-column:span 2;background:#ece4d3;border:1px solid #e3d9c4;border-radius:6px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a99c81;">[ forno a legna ]</span></div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<!-- ===== CONTATTI ===== -->
+<footer id="contatti" style="scroll-margin-top:80px;background:#1b1a17;color:#f1ebdc;padding:96px 34px 40px;">
+  <div style="max-width:1160px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:64px;padding-bottom:64px;border-bottom:1px solid #322f29;">
+      <div>
+        <h2 style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:52px;line-height:1;letter-spacing:-1.8px;margin:0 0 24px;text-wrap:balance;">Passa a trovarci a Frascati.</h2>
+        <p style="font-size:17px;line-height:1.6;color:#a59c87;max-width:420px;margin:0 0 32px;">Pizza piegata da passeggio, fritti e supplì appena fatti. Chiama per ordinare e ritirare.</p>
+        <a href="tel:0656306328" style="display:inline-block;background:#d8462a;color:#fff;font-weight:700;font-size:17px;padding:16px 30px;border-radius:999px;" style-hover="{background:'#e8541f'}">☎ 06 5630 6328</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:28px;">
+        <div>
+          <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#e8a23a;margin-bottom:8px;">Indirizzo</div>
+          <div style="font-size:16px;line-height:1.5;">Via Lunati, Frascati (RM)<br>Castelli Romani</div>
+        </div>
+        <div>
+          <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#e8a23a;margin-bottom:8px;">Seguici</div>
+          <div style="display:flex;flex-direction:column;gap:6px;font-size:16px;">
+            <a href="https://www.instagram.com/pizzeriadaromeo.frascati" style="color:#f1ebdc;" style-hover="{color:'#e8a23a'}">Instagram · @pizzeriadaromeo.frascati</a>
+            <a href="#contatti" style="color:#f1ebdc;" style-hover="{color:'#e8a23a'}">Facebook · Pizzeria da Romeo</a>
+            <a href="https://pizzeriadaromeoexpress.it" style="color:#f1ebdc;" style-hover="{color:'#e8a23a'}">pizzeriadaromeoexpress.it</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:28px;">
+      <span style="font-family:'Bodoni Moda',serif;font-weight:700;font-size:18px;">Da Romeo<span style="color:#d8462a;">.</span> Express</span>
+      <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1px;color:#6b6555;">© 2024 Da Romeo Express · Frascati</span>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;menuStart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;pizze&quot;,&quot;focacce&quot;,&quot;fritti&quot;,&quot;bruschette&quot;,&quot;bibite&quot;,&quot;dolci&quot;],&quot;default&quot;:&quot;pizze&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showClaims&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;showGallery&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  state = { cat: this.props.menuStart || 'pizze' };
+
+  renderVals() {
+    const menu = {
+      pizze: { note: 'Pizza tonda al forno a legna', items: [
+        { name: 'Focaccia', price: '4,00 €' },
+        { name: 'Bianca', price: '5,00 €' },
+        { name: 'Rossa', price: '4,50 €', desc: 'Pomodoro' },
+        { name: 'Marinara', price: '4,50 €', desc: 'Pomodoro, origano, aglio' },
+        { name: 'Margherita', price: '5,00 €', desc: 'Pomodoro, mozzarella' },
+        { name: 'Pachino', price: '7,00 €', desc: 'Mozzarella, pachino' },
+        { name: 'Napoli', price: '7,00 €', desc: 'Pomodoro, mozzarella, alici' },
+        { name: 'Zucchine', price: '7,00 €', desc: 'Mozzarella, zucchine, pepe' },
+        { name: 'Patate', price: '7,50 €', desc: 'Mozzarella, patate' },
+        { name: 'Funghi', price: '7,00 €', desc: 'Pomodoro, mozzarella, funghi' },
+        { name: 'Ortolana', price: '9,00 €', desc: 'Mozzarella, melanzane, zucchine' },
+        { name: 'Capricciosa', price: '9,00 €', desc: 'Pomodoro, mozzarella, uovo sodo, funghi, carciofini, olive' },
+        { name: 'Porcini', price: '9,00 €', desc: 'Mozzarella, funghi porcini' },
+        { name: 'Diavola', price: '8,00 €', desc: 'Pomodoro, mozzarella, salame piccante' },
+        { name: 'Bufalina', price: '10,00 €', desc: 'Pomodoro, bufala cotta, grana' },
+        { name: 'Salsiccia', price: '8,00 €', desc: 'Mozzarella, salsiccia' },
+        { name: 'Salsiccia e patate', price: '9,00 €', desc: 'Mozzarella, salsiccia, patate' },
+        { name: 'Cotto', price: '8,00 €', desc: 'Mozzarella, prosciutto cotto' },
+        { name: 'Crudo', price: '8,00 €', desc: 'Mozzarella, prosciutto crudo' },
+        { name: 'Cipolla e tonno', price: '8,00 €', desc: 'Pomodoro, mozzarella, tonno, cipolla' },
+        { name: 'Cicoria e salsiccia', price: '9,00 €', desc: 'Mozzarella, salsiccia, cicoria ripassata' },
+        { name: 'Calzone funghi', price: '7,00 €', desc: 'Mozzarella, funghi' },
+        { name: 'Calzone prosciutto crudo', price: '7,00 €', desc: 'Mozzarella, prosciutto crudo' },
+        { name: 'Salmone', price: '10,00 €', desc: 'Focaccia, burrata, salmone' },
+        { name: 'Fiori e alici', price: '9,00 €', desc: 'Mozzarella, fiori di zucca, alici' },
+        { name: '4 formaggi', price: '9,00 €', desc: 'Mozzarella, provola dolce, gorgonzola, sottiletta' },
+        { name: 'Boscaiola', price: '9,00 €', desc: 'Mozzarella, funghi, salsiccia' },
+        { name: 'Mortadella', price: '9,00 €', desc: 'Focaccia, burrata, mortadella, granella di pistacchio' },
+        { name: 'Rossa Special', price: '10,00 €', desc: 'Burrata, olive tagiasche, alici' },
+        { name: 'Norcino', price: '10,00 €', desc: 'Rossa, bufala fresca, salamino' },
+        { name: 'Provola e speck', price: '9,00 €', desc: 'Mozzarella, provola, speck' },
+        { name: 'Radicchio e gorgonzola', price: '9,00 €', desc: 'Mozzarella, gorgonzola, radicchio' },
+        { name: 'Diavola Extra', price: '10,00 €', desc: 'Base margherita, salame piccante, nduja' },
+        { name: 'Americana', price: '9,00 €', desc: 'Mozzarella, patatine fritte, wurstel' },
+        { name: 'Light', price: '10,00 €', desc: 'Focaccia, bresaola, rughetta, grana' },
+        { name: 'Prosciutto e fichi', price: '12,00 €', desc: 'Focaccia, prosciutto, fichi · stagionale' },
+        { name: 'Da Romeo', price: '10,00 €', desc: 'Pomodoro, rughetta, prosciutto crudo, grana' },
+        { name: 'Beatrice', price: '10,00 €', desc: 'Focaccia, bufala, pachino, crudo' },
+        { name: 'Newyorkese', price: '12,00 €', desc: 'Pomodoro, mozzarella, salame piccante, gorgonzola, nduja' },
+        { name: 'Tartufo', price: '15,00 €', desc: 'Mozzarella, taleggio, tartufo estivo (Umbria), guanciale affumicato · stagionale' },
+        { name: 'Tartufo 2', price: '15,00 €', desc: 'Focaccia, stracciata, tartufo estivo (Umbria), guanciale affumicato · stagionale' },
+      ]},
+      focacce: { note: 'Focacce farcite', items: [
+        { name: 'Pachino', price: '8,00 €' },
+        { name: 'Prosciutto crudo', price: '8,00 €' },
+        { name: 'Cicoria', price: '8,00 €' },
+        { name: 'Nutella', price: '8,00 €' },
+      ]},
+      fritti: { note: 'Fritti & supplì fatti in casa', items: [
+        { name: 'Supplì fatto in casa', price: '2,00 €' },
+        { name: 'Supplì cacio e pepe', price: '2,00 €' },
+        { name: 'Crocchetta di patate artigianale', price: '2,00 €/pz' },
+        { name: 'Chela di granchio', price: '1,00 €' },
+        { name: 'Filetto di pollo fritto', price: '1,50 €/pz' },
+        { name: 'Olive ascolane artigianali (4pz)', price: '5,00 €' },
+        { name: 'Mozzarellina fritta', price: '1,50 €/pz' },
+        { name: 'Fiore di zucca', price: '3,00 €' },
+        { name: 'Filetto di baccalà', price: '3,00 €' },
+        { name: 'Alette di pollo', price: '2,00 €/pz' },
+        { name: 'Patatine fritte', price: '5,00 €' },
+      ]},
+      bruschette: { note: 'Bruschette & crostini', items: [
+        { name: 'Bruschetta bianca', price: '3,00 €' },
+        { name: 'Bruschetta al pomodoro', price: '3,00 €' },
+        { name: 'Bruschetta paté di olive', price: '3,00 €' },
+        { name: 'Bruschetta paté di carciofi', price: '3,00 €' },
+        { name: 'Bruschetta prosciutto', price: '3,00 €' },
+        { name: 'Crostino mozzarella e prosciutto crudo', price: '7,00 €' },
+        { name: 'Crostino mozzarella e prosciutto cotto', price: '7,00 €' },
+        { name: 'Crostino mozzarella e crema di alici', price: '7,00 €' },
+        { name: 'Crostino mozzarella e cicoria', price: '7,00 €' },
+      ]},
+      bibite: { note: 'Bibite, birre & vino', items: [
+        { name: 'Acqua 50cl', price: '1,00 €' },
+        { name: 'Acqua 1,5L', price: '2,00 €' },
+        { name: 'Coca-Cola 33cl', price: '2,00 €' },
+        { name: 'Coca-Cola 1,5L', price: '4,00 €' },
+        { name: 'Vino bianco piccolo', price: '4,00 €' },
+        { name: 'Vino bianco grande', price: '10,00 €' },
+        { name: 'Aperol Spritz 20cl', price: '4,50 €' },
+        { name: 'Birra Moretti piccola', price: '3,00 €' },
+        { name: 'Birra Moretti grande', price: '4,00 €' },
+        { name: 'Birra Raffo grande', price: '5,00 €' },
+        { name: 'Birra Ichnusa grande', price: '5,00 €' },
+      ]},
+      dolci: { note: 'Dolci', items: [
+        { name: 'Sorbetto al limone', price: '2,50 €' },
+        { name: 'Tiramisù', price: '5,00 €' },
+        { name: 'Tartufini al Tiramisù', price: '8,00 €' },
+        { name: 'Zoccolette alla Nutella', price: '8,00 €' },
+      ]},
+    };
+
+    const order = [
+      { key: 'pizze', label: 'Pizze' },
+      { key: 'focacce', label: 'Focacce' },
+      { key: 'fritti', label: 'Fritti' },
+      { key: 'bruschette', label: 'Bruschette' },
+      { key: 'bibite', label: 'Bibite' },
+      { key: 'dolci', label: 'Dolci' },
+    ];
+
+    const tabBase = {
+      fontFamily: "'Space Mono', monospace", fontSize: '13px', fontWeight: 700,
+      letterSpacing: '1px', textTransform: 'uppercase', padding: '4px 2px',
+      background: 'transparent', border: 'none', cursor: 'pointer',
+      borderBottom: '2px solid transparent', transition: 'color .15s, border-color .15s',
+    };
+
+    const cats = order.map(c => ({
+      key: c.key, label: c.label,
+      onClick: () => this.setState({ cat: c.key }),
+      style: c.key === this.state.cat
+        ? { ...tabBase, color: '#d8462a', borderBottom: '2px solid #d8462a' }
+        : { ...tabBase, color: '#a39a85' },
+    }));
+
+    const active = menu[this.state.cat] || menu.pizze;
+
+    return {
+      cats,
+      items: active.items,
+      catNote: active.note,
+      showClaims: this.props.showClaims ?? true,
+      showGallery: this.props.showGallery ?? true,
+    };
+  }
+}
+</script>
+</body>
+</html>
